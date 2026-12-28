@@ -1,6 +1,6 @@
 {
-  "version": 1,
+  "version": 2,
   "file": "Silksong-Tracker.exe",
-  "sha256": "308f9e75b1a58a0d5720b1f10eb3108ca04f67c72a00b51dab8ad05f0afe4d06",
-  "notes": "First published version."
+  "sha256": "8e3d2ce0847f6933bca92285236c7e5b442f1f5938a757889a898d829b016caf",
+  "notes": "Overlay only shows over Silksong or the app. Remove objective. Objective Complete Notification. Footer moved to About."
 }
