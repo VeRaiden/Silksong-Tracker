@@ -1,6 +1,6 @@
 {
-  "version": 2,
+  "version": 7,
   "file": "Silksong-Tracker.exe",
-  "sha256": "8e3d2ce0847f6933bca92285236c7e5b442f1f5938a757889a898d829b016caf",
-  "notes": "Overlay only shows over Silksong or the app. Remove objective. Objective Complete Notification. Footer moved to About."
+  "sha256": "bf7ec9b518cc2c71148ad79d007e2ad06114d1b790b963f3375b38898bdf59b5",
+  "notes": "Maps with zoom, item icons, Wiki button, follow newest wish, faster detection, abyss Act III notification. Updates now come from main."
 }
