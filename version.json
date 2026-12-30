@@ -1,6 +1,6 @@
 {
-  "version": 7,
+  "version": 9,
   "file": "Silksong-Tracker.exe",
-  "sha256": "bf7ec9b518cc2c71148ad79d007e2ad06114d1b790b963f3375b38898bdf59b5",
-  "notes": "Maps with zoom, item icons, Wiki button, follow newest wish, faster detection, abyss Act III notification. Updates now come from main."
+  "sha256": "a29935e03a85bb5aabb6577d9ecb48df8ae02aa51265cf9a657e638f09f6ffe4",
+  "notes": "Recheck button. Items and locations on collecting wishes."
 }
